@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-07",
+  "summary": {
+    "settled_rows": 10,
+    "vetoes": 2,
+    "price": {
+      "settled": 10,
+      "wins": 0,
+      "losses": 10,
+      "win_rate_pct": 0.0,
+      "expectancy_pct": -0.856,
+      "total_net_pct": -8.56,
+      "profit_factor": 0.0
+    },
+    "info": {
+      "settled": 8,
+      "wins": 0,
+      "losses": 8,
+      "win_rate_pct": 0.0,
+      "expectancy_pct": -1.005,
+      "total_net_pct": -8.04,
+      "profit_factor": 0.0
+    },
+    "settled": 8,
+    "wins": 0,
+    "losses": 8,
+    "win_rate_pct": 0.0,
+    "expectancy_pct": -1.005,
+    "total_net_pct": -8.04
+  },
+  "deltas_vs": "2026-12-06.json",
+  "deltas": {
+    "price": {
+      "settled": "+0",
+      "expectancy": "+0.00"
+    },
+    "info": {
+      "settled": "+0",
+      "expectancy": "+0.00"
+    },
+    "vetoes": "+0"
+  },
+  "per_coin": {
+    "bitcoin": {
+      "signal_price": "HOLD",
+      "signal_info": "HOLD",
+      "vetoed": false,
+      "conf_price": 18.87,
+      "conf_info": 18.87,
+      "band_position": "inside",
+      "sentiment": {
+        "n": 0,
+        "pos": 0,
+        "neg": 0,
+        "neu": 0
+      },
+      "watch": "inside: -8.1% day reaches BUY zone (44,008.35), +2.2% day reaches SELL zone (48,928.92) [inside]",
+      "skipped": ""
+    },
+    "ethereum": {
+      "signal_price": "HOLD",
+      "signal_info": "HOLD",
+      "vetoed": false,
+      "conf_price": 18.31,
+      "conf_info": 18.31,
+      "band_position": "inside",
+      "sentiment": {
+        "n": 0,
+        "pos": 0,
+        "neg": 0,
+        "neu": 0
+      },
+      "watch": "inside: -8.7% day reaches BUY zone (1,359.38), +1.2% day reaches SELL zone (1,506.98) [inside]",
+      "skipped": ""
+    },
+    "solana": {
+      "signal_price": "HOLD",
+      "signal_info": "HOLD",
+      "vetoed": false,
+      "conf_price": 16.53,
+      "conf_info": 16.53,
+      "band_position": "inside",
+      "sentiment": {
+        "n": 0,
+        "pos": 0,
+        "neg": 0,
+        "neu": 0
+      },
+      "watch": "inside: -6.7% day reaches BUY zone (57.62), +5.1% day reaches SELL zone (64.89) [inside]",
+      "skipped": ""
+    }
+  },
+  "settling_tomorrow": {
+    "bitcoin": {
+      "price": "HOLD",
+      "info": "HOLD"
+    },
+    "ethereum": {
+      "price": "HOLD",
+      "info": "HOLD"
+    },
+    "solana": {
+      "price": "HOLD",
+      "info": "HOLD"
+    }
+  },
+  "maturity": {
+    "settled_slowest_arm": 8,
+    "required_per_arm": 30,
+    "to_go": 22
+  }
+}
